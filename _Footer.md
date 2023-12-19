@@ -1,0 +1,1 @@
+![](https://media.istockphoto.com/id/970445474/fr/photo/microphones-de-diff%C3%A9rents-m%C3%A9dias-radio-t%C3%A9l%C3%A9vision-et-presse-pour-la-conf%C3%A9rence-de-presse-ou.jpg?s=1024x1024&w=is&k=20&c=ljCnxm7umx9faO6ScrSNc0B7GQcXRwpLFE9oP8XiUNc=)
